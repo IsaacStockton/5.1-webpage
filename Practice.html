@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+     <head>
+        <meta charset="UTF-8">
+        <title>W5 assignment: Web Page</title>
+
+        <Style>
+            body{
+                margin: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                line-height: 1.6;
+                background-color: #1b1f2f;
+                color: #f5f5f5;
+            }
+            .container{
+                max-width: 960px;
+                margin: 0 auto;
+                padding: 1.5rem;
+            }
+            header{
+                background-color: #262b3b;
+                border-bottom: 2px solid #444c6b;
+            }
+            header h1 {
+                margin: 0;
+                padding: 1rem 0;
+                text-align: center;
+                letter-spacing: 1px;
+            }
+            nav{
+                background-color: #141826;
+                border-bottom: 1px solid #444c6b;
+            }
+            nav ul {
+                list-style: none;
+                margin: 0;
+                padding: 0.5rem 0;
+                display: flex;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+            nav a {
+                text-decoration: none;
+                color: #e0e4ff;
+                font-weight: bold;
+            }
+            nav a:hover {
+                text-decoration: none;
+            }
+            h2 {
+                margin-top: 2rem;
+                border-bottom: 2px solid #444c6b;
+                padding-bottom: 0.25rem;
+            }
+            .info-box {
+                background-color: #23273a;
+                border-radius: 6px;
+                padding: 1rem;
+                margin-top: 1rem;
+            }
+            .image-row {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+            .image-row figure {
+                flex: 1 1 240px;
+                background-color: #23273a;
+                padding: 0.75rem;
+                border-radius: 6px;
+                text-align: center;
+            }
+            .image-row img {
+                max-width: 100%;
+                height: auto;
+                border-radius: 4px;
+            }
+            .image-row figcaption {
+                font-size: 0.9rem;
+                margin-top: 0.5rem;
+            }
+            ul.feature-list {
+                padding-left: 1.2rem;
+            }
+            footer {
+                text-align: center;
+                font-size: 0.9rem;
+                padding: 1rem 0;
+                margin-top: 2rem;
+                background-color: #141826;
+                border-top: 1px solid #444c6b;
+            }
+            a {
+                color: #9ad0ff;
+            }
+        </Style>
+
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <h1>Seizing the Underworld - Practice Web Page</h1>
+            </div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="features">Features</a></li>
+                <li><a href="gallery">Images</a></li>
+                <li><a href="contact">Contact Info</a></li>
+            </ul>
+        </nav>
+        <main>
+            <div class="container">
+                <section id="overview">
+                    <h2>Overview</h2>
+                    <div class="info-box">
+                        <p>
+                          Welcome to my <strong>W5 Assignment: Web Page</strong>! This page is a simple
+                          practice project with both HTML and CSS. I am using the theme of my fantasy
+                          dungeon crawler board game, <em>Seizing the Underworld</em>.  
+                        </p>
+                        <p>
+                            The goal of this page is to show my understanding of:
+                        </p>
+                        <ul>
+                            <li>A clear and readable layout Website</li>
+                            <li>A basic HTML structure with a heading and paragraphs</li>
+                            <li>Adding images with descriptive text</li>
+                            <li>A simple CSS styling for color, spacing, and fonts</li>
+                        </ul>
+                    </div>
+                </section>
+                <section id="features">
+                    <h2>Game Features</h2>
+                    <p>
+                        In <strong>Seizing the Underworld</strong>, players will lead a party of heroes
+                        into a dangerous realm filled with monsters, traps, and ancient relics. The game
+                        focuses tactical movement, cooerative strategies, and luck with the dice.
+                    </p>
+
+                    <div class="info-box">
+                        <h3>Main Elements</h3>
+                        <ul class="feature-list">
+                            <li><strong>Heroes:</strong> Each hero character have their own unique abilities and stats</li>
+                            <li><strong>Monsters:</strong>The dungeons are full of demons, undead, and other horrific creates</li>
+                            <li><strong>Relics:</strong>These powerful artifacts can befound within the dungeons and can help turn a battle</li>
+                            <li><strong>Objectives</strong>Your main objectives are to complete quest, find treaure, and survive</li>
+                        </ul>
+                    </div>
+                </section>
+                <section id="gallery">
+                    <h2>Image Gallery</h2>
+                    <p>
+                        Below are some images of both the games board game characters cards and one of 
+                        the many different layout of the dungeons that the players can play through.
+                    </p>
+                    <div class="image-row">
+                        <figure>
+                            <img src="Game board.png" alt="Board Game dungeon Layout">
+                            <figcaption>An example of a dungeon layout</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="stocktons Final.jpg" alt="Close-up of hero cards">
+                            <figcaption>Here are of the hero playing cards</figcaption>
+                        </figure>
+                    </div>
+                </section>
+                <section id="contact">
+                    <h2>Contact &amp; media</h2>
+                    <div class="info-box">
+                        <p>
+                            Here is where I would put where people can contact us throught email or
+                            call us. As well as a place where they can access our social medias.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Our email</li>
+                            <li>Phone number</li>
+                            <li>X account link</li>
+                            <li>instagram link</li>
+                            <li>Youtube channel link</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer>
+            &copy; 2025 W5 Assignment: Web Page &ndash; Practice HTML &amp; CSS
+        </footer>
+    </body>
+</html>
